@@ -1,0 +1,2 @@
+{"type": "user", "isSidechain": false, "cwd": "{{REPO}}", "sessionId": "S", "uuid": "u1", "message": {"role": "user", "content": [{"type": "text", "text": "<command-name>/grilling</command-name>\n<command-args>cache</command-args>"}]}}
+{"type": "assistant", "isSidechain": false, "uuid": "a1", "message": {"role": "assistant", "content": [{"type": "text", "text": "Question 1: ..."}]}}
