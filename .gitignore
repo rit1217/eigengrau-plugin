@@ -1,0 +1,4 @@
+node_modules/
+.wiki/
+.claude/settings.local.json
+.claude/worktrees/

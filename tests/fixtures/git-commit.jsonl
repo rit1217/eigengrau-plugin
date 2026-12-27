@@ -1,0 +1,4 @@
+{"type": "user", "isSidechain": false, "cwd": "{{REPO}}", "sessionId": "S", "uuid": "u1", "message": {"role": "user", "content": [{"type": "text", "text": "Commit it"}]}}
+{"type": "assistant", "isSidechain": false, "cwd": "{{REPO}}", "uuid": "at1", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t1", "name": "Bash", "input": {"command": "git -C \"{{REPO}}\" commit -m \"fix: parser\""}}]}}
+{"type": "user", "isSidechain": false, "uuid": "rt1", "toolUseResult": {}, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "t1", "content": "ok"}]}}
+{"type": "assistant", "isSidechain": false, "uuid": "a1", "message": {"role": "assistant", "content": [{"type": "text", "text": "Committed."}]}}

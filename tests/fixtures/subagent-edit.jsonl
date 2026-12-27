@@ -1,0 +1,3 @@
+{"type": "user", "isSidechain": false, "cwd": "{{REPO}}", "sessionId": "S", "uuid": "u1", "message": {"role": "user", "content": [{"type": "text", "text": "Ask an agent"}]}}
+{"type": "assistant", "isSidechain": true, "cwd": "{{REPO}}", "uuid": "at1", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t1", "name": "Edit", "input": {"file_path": "{{REPO}}/src/parser.js", "old_string": "a", "new_string": "b"}}]}}
+{"type": "assistant", "isSidechain": false, "uuid": "a1", "message": {"role": "assistant", "content": [{"type": "text", "text": "Agent done."}]}}

@@ -1,0 +1,8 @@
+{
+  "name": "eigengrau",
+  "version": "0.1.0",
+  "description": "One private Wiki per repository and one development process run by one Orchestrator: planning skills, build agents and plain sessions all read and write decisions in one place.",
+  "author": { "name": "Phurit Warapattanapong" },
+  "license": "MIT",
+  "keywords": ["memory", "wiki", "decisions", "orchestrator", "agents", "worktrees"]
+}
